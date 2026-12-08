@@ -1,0 +1,5 @@
+{
+  "profile": { "name": "Siteless Market", "description": "A free board for small companies for sale, with no website: founders pitch by DM, you approve, and your bot drafts the X post. Never brokers or touches money." },
+  "skills": ["siteless-market", "siteless-market-getting-started"],
+  "gettingStarted": "siteless-market-getting-started"
+}
